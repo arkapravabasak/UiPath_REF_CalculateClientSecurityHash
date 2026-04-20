@@ -1,0 +1,6 @@
+{
+  "Name": "REF_Calculate_Client_Security_Hash",
+  "ProjectType": "Process",
+  "Description": "Robotic Enterprise Framework project for the Calculate Client Security Hash Challenge",
+  "MainFile": "Main.xaml"
+}

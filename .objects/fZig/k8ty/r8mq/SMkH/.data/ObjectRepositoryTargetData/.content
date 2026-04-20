@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Jy0Zx52N3UG4NqkMWtsQXA" Reference="suGgZ6st1UC5XYGiSLYjZA/SMkHqf2itEWwrWZJQ5WrNA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/109610970" CVScreenId="5ce99d20-162a-438d-95ed-407544a58140" DesignTimeRectangle="429, 404, 1078, 54" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='newComment' matching:id='fuzzy' fuzzylevel:id='0.0' tag='TEXTAREA' type='text' class='form-control' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="212a6328-cd76-415c-b0f0-49ce3a5cb3ee" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='WI-Update' title='ACME System 1' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="5ce99d20-162a-438d-95ed-407544a58140" CvTextArea="52, 324, 111, 13" CvTextArgument="Add Comments:" CvType="Text" DesignTimeRectangle="429, 379, 108, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='' aaname='Add Comments:' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Add Comments:' /&gt;" Guid="bdaac284-ceb8-41c2-9e7b-e8e67b9eb810" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="de1972ed6d54142c7b2d572862e2dcf4.jpg" xmlns="">0U7cbFCAGdkm4_bB2LTulqg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Home",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "cHOOP_ft30Gr-NAMD8yeFw",
+  "Reference": "suGgZ6st1UC5XYGiSLYjZA/cHOOP_ft30Gr-NAMD8yeFw",
+  "ParentRef": "suGgZ6st1UC5XYGiSLYjZA/PKSNyCHBUE-2fAqMvF5Lgw",
+  "Created": "2026-04-20T16:57:55.9094208Z",
+  "Updated": "2026-04-20T16:57:55.9094208Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

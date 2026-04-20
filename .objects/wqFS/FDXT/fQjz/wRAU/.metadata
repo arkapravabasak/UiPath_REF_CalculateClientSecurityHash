@@ -1,0 +1,13 @@
+﻿{
+  "Name": "sha-1",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "wRAUWdmk806Dm7UyMmhWeg",
+  "Reference": "suGgZ6st1UC5XYGiSLYjZA/wRAUWdmk806Dm7UyMmhWeg",
+  "ParentRef": "suGgZ6st1UC5XYGiSLYjZA/fQjzhSccLUSFxroIiqfWTA",
+  "Created": "2026-04-20T08:08:06.1928139Z",
+  "Updated": "2026-04-20T08:08:06.1928139Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

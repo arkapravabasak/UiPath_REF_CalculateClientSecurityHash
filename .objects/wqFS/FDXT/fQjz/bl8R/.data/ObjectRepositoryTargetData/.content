@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nIV0VA82ikWR9b_z3YZGBQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="sha1-online.com" CVScreenId="202e4b65-ba3f-4fd3-b569-eab3f5412a1b" CvElementArea="1109, 309, 49, 23" CvTextArea="1117, 313, 33, 13" CvTextArgument="hash" CvType="Button" DesignTimeRectangle="1111, 310, 47, 21" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' type='submit' /&gt;" Guid="e9550bc5-92db-4cc1-a6f3-86eb67fab569" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SHA1 online' /&gt;" SearchSteps="Selector, CV" Version="V6">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="e0f40d2e111aaff16d866e8f2e050daf.jpg" xmlns="">0MRwsu-YVXEKAQR-0y4SQMw</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

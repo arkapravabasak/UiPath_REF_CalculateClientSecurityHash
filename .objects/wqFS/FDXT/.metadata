@@ -1,0 +1,12 @@
+﻿{
+  "Name": "1.0.0",
+  "Type": "AppVersion",
+  "Id": "FDXTtAvO90qcuuxA8Mvq0A",
+  "Reference": "suGgZ6st1UC5XYGiSLYjZA/FDXTtAvO90qcuuxA8Mvq0A",
+  "ParentRef": "suGgZ6st1UC5XYGiSLYjZA/wqFSxzfs3E6CDFlmy_SVBg",
+  "Created": "2026-04-20T08:08:05.9685922Z",
+  "Updated": "2026-04-20T08:08:05.9685922Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

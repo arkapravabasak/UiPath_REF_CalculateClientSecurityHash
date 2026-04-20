@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Actions WIID Descriptio…",
+  "Type": "Element",
+  "Id": "26bDDj6OMEeds1sgQL7Qyw",
+  "Reference": "suGgZ6st1UC5XYGiSLYjZA/26bDDj6OMEeds1sgQL7Qyw",
+  "ParentRef": "suGgZ6st1UC5XYGiSLYjZA/PKSNyCHBUE-2fAqMvF5Lgw",
+  "Created": "2026-04-15T18:12:39.9161873Z",
+  "Updated": "2026-04-15T18:12:39.9161873Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

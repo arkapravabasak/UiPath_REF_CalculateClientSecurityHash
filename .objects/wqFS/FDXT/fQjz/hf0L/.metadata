@@ -1,0 +1,13 @@
+﻿{
+  "Name": "SHA1 Result",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "hf0LMrdRlEm-T4Tc-CVtWg",
+  "Reference": "suGgZ6st1UC5XYGiSLYjZA/hf0LMrdRlEm-T4Tc-CVtWg",
+  "ParentRef": "suGgZ6st1UC5XYGiSLYjZA/fQjzhSccLUSFxroIiqfWTA",
+  "Created": "2026-04-20T14:14:35.5825373Z",
+  "Updated": "2026-04-20T14:14:35.5825373Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

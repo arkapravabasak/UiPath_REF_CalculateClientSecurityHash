@@ -1,0 +1,11 @@
+﻿{
+  "Name": "ACME-Test (1)",
+  "Type": "App",
+  "Id": "fZigBTZRzkSEWjw1NJNRXA",
+  "Reference": "suGgZ6st1UC5XYGiSLYjZA/fZigBTZRzkSEWjw1NJNRXA",
+  "Created": "2026-04-15T17:58:23.6438948Z",
+  "Updated": "2026-04-15T17:58:23.6438948Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

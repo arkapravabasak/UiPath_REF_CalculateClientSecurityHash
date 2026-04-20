@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Jyr3k0aBK0ijRZ5kQyaceg" Reference="suGgZ6st1UC5XYGiSLYjZA/RRA6K0Skl06LEU-ifPbXWw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com" CVScreenId="21e5380d-eb5c-4c1b-882c-99499d1b8512" CvElementArea="458, 491, 205, 50" CvTextArea="526, 506, 93, 18" CvTextArgument="Work Items" CvType="Button" DesignTimeRectangle="461, 493, 200, 46" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                          Work Items' parentid='dashmenu' tag='BUTTON' /&gt;" Guid="07b82210-075a-4620-a631-1c0b034b284a" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="805b8176afa1e84b0ba02a4887e06f93.jpg" xmlns="">03-LT10ob8keFKM3heguvug</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

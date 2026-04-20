@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Client Country",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "5f3wXLaAoE2HQkZ3H5U7Jw",
+  "Reference": "suGgZ6st1UC5XYGiSLYjZA/5f3wXLaAoE2HQkZ3H5U7Jw",
+  "ParentRef": "suGgZ6st1UC5XYGiSLYjZA/r8mqPMs6c0KG1vAWTXgA_A",
+  "Created": "2026-04-20T16:12:49.7614758Z",
+  "Updated": "2026-04-20T16:12:49.7614758Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hN_PDW4CjEa0NJn-MOEvYw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/109610970" CVScreenId="369711ea-2830-44e4-a548-b99e34e85f50" CvType="AnyWordGroup" DesignTimeRectangle="602, 496, 47, 14" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="7da8c1b5-dfee-425d-8ff4-3031c80aafcc" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="369711ea-2830-44e4-a548-b99e34e85f50" CvTextArea="497, 497, 104, 16" CvTextArgument="Client Country:" CvType="Text" DesignTimeRectangle="499, 496, 101, 16" FuzzySelectorArgument="&lt;webctrl type='' tag='B' class='' aaname='Client Country:' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Client Country:' /&gt;" Guid="e8305039-d1ca-4731-9e51-c802cc0d77cd" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="701a59a29517bc555e4f93189f215ff5.jpg" xmlns="">0wIyww9-XEkWoBmdLI-aW6g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

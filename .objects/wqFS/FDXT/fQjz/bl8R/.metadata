@@ -1,0 +1,13 @@
+﻿{
+  "Name": "hash",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "bl8Rlncz40yj_LVH0rxLzQ",
+  "Reference": "suGgZ6st1UC5XYGiSLYjZA/bl8Rlncz40yj_LVH0rxLzQ",
+  "ParentRef": "suGgZ6st1UC5XYGiSLYjZA/fQjzhSccLUSFxroIiqfWTA",
+  "Created": "2026-04-20T14:14:35.4976087Z",
+  "Updated": "2026-04-20T14:14:35.4976087Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

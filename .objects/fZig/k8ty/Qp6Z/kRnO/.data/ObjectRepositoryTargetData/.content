@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0gQYZJAWaEC2uI5-ErhRQQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ec39aeb9-3216-411a-ae74-274004ecf9cf" CvElementArea="466, 582, 63, 36" CvTextArea="479, 592, 38, 18" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="468, 583, 60, 34" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' /&gt;" Guid="97b9b389-1e92-46aa-ab0d-107906f80c47" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="Selector, CV" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="19920232b0b50e0f5e236192f5b0e978.jpg" xmlns="">0D29Mp3NPuEaC3Gop3kIySQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
